@@ -1,7 +1,7 @@
 name: mika_runtime
 version: 0.1.0
-description: "DOMCO Mika runtime integrations bridge for Notion, Todoist, and Cal.com using synced OAuth tokens."
-author: DOMCO
+description: "DomHubs Mika runtime integrations bridge for Notion, Todoist, and Cal.com using synced OAuth tokens."
+author: DomHubs
 kind: backend
 provides_tools:
   - mika_integrations_status
